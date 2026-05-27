@@ -29,8 +29,3 @@ For source-code use:
 - Python packages:
   - requests
   - urllib3
-
-Install packages:
-
-```powershell
-python -m pip install requests urllib3
